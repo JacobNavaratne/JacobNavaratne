@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Jacob Navaratne 👋
 
-<!--
-**SmartSparkCoding/SmartSparkCoding** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Year 9 student at Ashford School (UK), tech enthusiast, and creator behind **SmartSparkCoding**.  
+I love building cool things with code, helping others solve tech problems, and learning more about AI, programming, and design.
 
-Here are some ideas to get you started:
+## 🔥 What I'm into
+- 💻 Coding and computer science projects
+- 🤝 Building with the Hack Club community
+- 🧠 Maths, Science, and problem solving
+- 🎨 Learning CAD and product design
+- 🏊 Swimming (including galas)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently leveling up
+- Better programming skills across new languages and tools
+- More open-source contributions on GitHub
+- Stronger design + maker workflows
+
+## 📌 Featured links
+- 🌐 Website: [jacob.navaratne.uk](https://jacob.navaratne.uk/)
+- 🐙 GitHub: [@SmartSparkCoding](https://github.com/SmartSparkCoding)
+- ⚡ Hack Club: `@Jacob`
+
+## 📊 GitHub stats
+![Jacob's GitHub stats](https://github-readme-stats.vercel.app/api?username=SmartSparkCoding&show_icons=true&theme=tokyonight)
