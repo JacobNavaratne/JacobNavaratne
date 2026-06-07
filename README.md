@@ -18,7 +18,7 @@ I love building cool things with code, helping others solve tech problems, and l
 ## 📌 Featured links
 - 🌐 Website: [jacob.navaratne.uk](https://jacob.navaratne.uk/)
 - 🐙 GitHub: [@SmartSparkCoding](https://github.com/SmartSparkCoding)
-- ⚡ Hack Club: `@Jacob`
+- ⚡ Hack Club: [hackclub.com](https://hackclub.com/) (`@Jacob`)
 
 ## 📊 GitHub stats
 ![Jacob's GitHub stats](https://github-readme-stats.vercel.app/api?username=SmartSparkCoding&show_icons=true&theme=tokyonight)
