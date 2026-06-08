@@ -1,9 +1,9 @@
-# Hey, I'm Jacob Navaratne 👋
+# Hey, I'm Jacob Navaratne
 
-🚀 Year 9 student at Ashford School (UK), tech enthusiast, and creator behind **SmartSparkCoding**.  
+Year 9 student in Ashford, Kent (UK), tech enthusiast, and creator behind **SmartSparkCoding**.  
 I love building cool things with code, helping others solve tech problems, and learning more about AI, programming, and design.
 
-## 🔥 What I'm into
+## What I'm into
 - 💻 Coding and computer science projects
 - 🤝 Building with the Hack Club community
 - 🧠 Maths, Science, and problem solving
